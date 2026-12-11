@@ -53,7 +53,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.6",
+    "@fastify/static": "^10.1.12",
     "bowser": "^2.14.1",
     "ejs": "^7.0.2",
     "esbuild": "^0.28.2",
