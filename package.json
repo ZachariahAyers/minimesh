@@ -54,24 +54,24 @@
   },
   "dependencies": {
     "@fastify/static": "^10.1.6",
-    "bowser": "^2.14.1",
+    "bowser": "^2.15.1",
     "ejs": "^7.0.2",
     "esbuild": "^0.28.2",
-    "fastify": "^5.12.7",
-    "highlight.js": "^11.12.0",
-    "markdown-it": "^15.0.3",
-    "node-html-parser": "^9.0.5",
-    "preact-render-to-string": "^6.8.1",
+    "fastify": "^5.12.10",
+    "highlight.js": "^11.13.0",
+    "markdown-it": "^15.2.2",
+    "node-html-parser": "^9.0.25",
+    "preact-render-to-string": "^6.8.4",
     "sass": "^1.105.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "@happy-dom/global-registrator": "^21.0.3",
+    "@biomejs/biome": "2.6.12",
+    "@happy-dom/global-registrator": "^21.0.4",
     "@types/ejs": "^3.1.5",
-    "@types/node": "^22.20.5",
-    "preact": "^11.0.1",
-    "tsdown": "^0.23.1",
-    "typescript": "^7.0.2"
+    "@types/node": "^22.20.8",
+    "preact": "^11.3.0",
+    "tsdown": "^0.23.13",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "preact": ">=10.19.0"
